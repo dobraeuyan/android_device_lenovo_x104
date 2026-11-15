@@ -310,3 +310,5 @@ vendor/etc/media_profiles_V1_0.xml
 vendor/etc/media_profiles_vendor.xml
 
 vendor/etc/thermal-engine.conf
+
+etc/firmware/wlan/prima/WCNSS_qcom_wlan_nv.bin:vendor/firmware/wlan/prima/WCNSS_qcom_wlan_nv.bin
