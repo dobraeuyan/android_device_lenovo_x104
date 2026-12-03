@@ -1,7 +1,7 @@
-/dev/block/by-name/vendor			/vendor		ext4	ro,barrier=1,discard						wait,nofail
+/dev/block/by-name/vendor			/vendor		ext4	ro,barrier=1,discard						wait,nofail,first_stage_mount
 
 /dev/block/by-name/userdata			/data		f2fs	nosuid,nodev,noatime,discard,flush_merge			wait,formattable,quota,fileencryption=adiantum
-/dev/block/by-name/persist			/mnt/per	ext4	nosuid,noatime,nodev,barrier=1					wait,nofail
+/dev/block/by-name/persist			/mnt/vendor/persist	ext4	nosuid,noatime,nodev,barrier=1					wait,nofail
 
 /dev/block/by-name/boot				/boot		emmc	defaults							defaults
 /dev/block/by-name/recovery			/recovery	emmc	defaults							defaults
